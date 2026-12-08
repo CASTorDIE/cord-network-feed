@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T22:23:02.449Z",
+  "generatedAt": "2026-12-08T22:28:06.030Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-08T22:23:02.449Z",
+    "fetchedAt": "2026-12-08T22:28:06.030Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
   "summary": {
     "streamerCount": 44,
-    "liveCount": 3,
-    "offlineCount": 41
+    "liveCount": 2,
+    "offlineCount": 42
   },
   "streamers": [
     {
@@ -20,7 +20,7 @@
       "is_live": true,
       "title": "🔴 FINALLY ON CHAPTER 3! | GTA 6 Adventures continued...",
       "game_name": "Grand Theft Auto VI",
-      "viewer_count": 99,
+      "viewer_count": 100,
       "follower_count": 15179,
       "language": "en",
       "started_at": "2026-12-08T20:01:29Z",
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "🌴  CH. 4 VICE CITY | BE NICE OR I WILL CRASH OUT TODAY | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Grand Theft Auto VI",
-      "viewer_count": 58,
+      "viewer_count": 62,
       "follower_count": 11451,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
@@ -43,21 +43,6 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cd87992-ba7b-4e74-95f9-67640acac650-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/billygoat",
       "description": "♡Hey! I play a variety of games from souls to shooters! Check out out my About Page for more info♡"
-    },
-    {
-      "user_login": "beckybplays",
-      "user_name": "BeckyBPlays",
-      "is_live": true,
-      "title": "First Look at ECHO EXPEDITIONS! 🔮 Palia Beyond the Veil (0.209) w/ Freckles",
-      "game_name": "Palia",
-      "viewer_count": 29,
-      "follower_count": 5126,
-      "language": "en",
-      "started_at": "2026-12-08T18:42:23Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_beckybplays-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2abc4443-3590-43b4-a143-d97494fc7906-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/beckybplays",
-      "description": "I may or may not be Becky with the good hair but either way, the hair is pretty amazing~ I'm just a variety streamer who loves playing a little bit of everything and building a community of amazing gamers/ streamers too. "
     },
     {
       "user_login": "4kaizen_gaming",
@@ -148,6 +133,21 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51c5f1bd-81e6-4fa8-8412-05cbb633416f-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/ayejohnson",
       "description": "Live everyday @ 6:30PM EST - Business email - Ayejohnson626@gmail.com - Catch a stream! Link Below 👇 for all socials!"
+    },
+    {
+      "user_login": "beckybplays",
+      "user_name": "BeckyBPlays",
+      "is_live": false,
+      "title": "",
+      "game_name": "",
+      "viewer_count": null,
+      "follower_count": 5126,
+      "language": "",
+      "started_at": "",
+      "thumbnail_url": "",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2abc4443-3590-43b4-a143-d97494fc7906-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/beckybplays",
+      "description": "I may or may not be Becky with the good hair but either way, the hair is pretty amazing~ I'm just a variety streamer who loves playing a little bit of everything and building a community of amazing gamers/ streamers too. "
     },
     {
       "user_login": "boww_wolf",
