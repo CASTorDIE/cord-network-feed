@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T18:18:04.346Z",
+  "generatedAt": "2026-12-08T18:23:00.670Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-08T18:18:04.346Z",
+    "fetchedAt": "2026-12-08T18:23:00.670Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
