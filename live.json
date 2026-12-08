@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T18:53:01.519Z",
+  "generatedAt": "2026-12-08T18:58:02.295Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-08T18:53:01.519Z",
+    "fetchedAt": "2026-12-08T18:58:02.295Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,7 +20,7 @@
       "is_live": true,
       "title": "First Look at ECHO EXPEDITIONS! 🔮 Palia Beyond the Veil (0.209) w/ Freckles",
       "game_name": "Palia",
-      "viewer_count": 5,
+      "viewer_count": 15,
       "follower_count": 5126,
       "language": "en",
       "started_at": "2026-12-08T18:42:23Z",
