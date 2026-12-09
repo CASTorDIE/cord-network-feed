@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T08:28:07.141Z",
+  "generatedAt": "2026-12-09T08:33:05.637Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T08:28:07.141Z",
+    "fetchedAt": "2026-12-09T08:33:05.637Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "Yap Sesh II !Discord !Wishlist",
       "game_name": "Just Chatting",
-      "viewer_count": 6,
+      "viewer_count": 5,
       "follower_count": 362,
       "language": "en",
       "started_at": "2026-12-09T05:59:12Z",
