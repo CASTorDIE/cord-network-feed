@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T03:08:04.333Z",
+  "generatedAt": "2026-12-09T03:13:03.150Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T03:08:04.333Z",
+    "fetchedAt": "2026-12-09T03:13:03.150Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
   "summary": {
     "streamerCount": 44,
-    "liveCount": 6,
-    "offlineCount": 38
+    "liveCount": 5,
+    "offlineCount": 39
   },
   "streamers": [
     {
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "✅24/7 DROP STREAM✅DAY 1035✅!discord✅🙃REVIEWING MY TWITCH RECAP🙃WE'RE BACK WITH MAX ENERGY🙃WE ARE SENDING IT AND ACCEPTING ALL HATE COMMEN",
       "game_name": "Rocket League",
-      "viewer_count": 724,
-      "follower_count": 134072,
+      "viewer_count": 758,
+      "follower_count": 134071,
       "language": "en",
       "started_at": "2026-12-09T01:09:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brycexd-960x540.jpg",
@@ -30,27 +30,12 @@
       "description": "Hey guys. Let's have a good time BUSINESS INQUIRIES: BrycexD@dulcedo.com"
     },
     {
-      "user_login": "ayejohnson",
-      "user_name": "ayejohnson",
-      "is_live": true,
-      "title": "YAPPING AND HORROR GAMES 💎 GET YOUR SNACKS AND GET IN HERE 💎 !DISCORD !YOUTUBE !MERCH",
-      "game_name": "Games + Demos",
-      "viewer_count": 104,
-      "follower_count": 2802,
-      "language": "en",
-      "started_at": "2026-12-08T23:05:50Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayejohnson-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51c5f1bd-81e6-4fa8-8412-05cbb633416f-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/ayejohnson",
-      "description": "Live everyday @ 6:30PM EST - Business email - Ayejohnson626@gmail.com - Catch a stream! Link Below 👇 for all socials!"
-    },
-    {
       "user_login": "billygoat",
       "user_name": "billygoat",
       "is_live": true,
       "title": "🌴 RETURN TO OW RAHHH | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Overwatch",
-      "viewer_count": 58,
+      "viewer_count": 62,
       "follower_count": 11457,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
@@ -65,7 +50,7 @@
       "is_live": true,
       "title": "1ST time Elden Ring Randomizer! Day 5. UNC bangs his head against a wall",
       "game_name": "ELDEN RING",
-      "viewer_count": 30,
+      "viewer_count": 28,
       "follower_count": 353,
       "language": "en",
       "started_at": "2026-12-09T01:56:51Z",
@@ -80,7 +65,7 @@
       "is_live": true,
       "title": "WE BACK!!!!!!!!!!!!!! I MISSED YALL!!!!!!!!! WE GAMING TONIGHT!",
       "game_name": "VALORANT",
-      "viewer_count": 9,
+      "viewer_count": 8,
       "follower_count": 2111,
       "language": "en",
       "started_at": "2026-12-09T01:24:58Z",
@@ -95,7 +80,7 @@
       "is_live": true,
       "title": "I'm Testing things out, Came hang?",
       "game_name": "Apex Legends",
-      "viewer_count": 1,
+      "viewer_count": 2,
       "follower_count": 123,
       "language": "en",
       "started_at": "2026-12-09T02:56:51Z",
@@ -163,6 +148,21 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3033d501-164d-4f62-9f8b-772715d7c4a1-profile_image-300x300.jpeg",
       "twitch_url": "https://www.twitch.tv/astral_celestial",
       "description": " Welcome to the  channel, you beautiful people. I'm new to streaming you will see a lot of me playing  various games so. Follow and subscribe and  grab a seat it's about to be a journey!!!!!"
+    },
+    {
+      "user_login": "ayejohnson",
+      "user_name": "ayejohnson",
+      "is_live": false,
+      "title": "",
+      "game_name": "",
+      "viewer_count": null,
+      "follower_count": 2802,
+      "language": "",
+      "started_at": "",
+      "thumbnail_url": "",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51c5f1bd-81e6-4fa8-8412-05cbb633416f-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/ayejohnson",
+      "description": "Live everyday @ 6:30PM EST - Business email - Ayejohnson626@gmail.com - Catch a stream! Link Below 👇 for all socials!"
     },
     {
       "user_login": "beckybplays",
