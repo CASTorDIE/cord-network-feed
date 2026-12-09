@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T08:08:05.461Z",
+  "generatedAt": "2026-12-09T08:13:08.419Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T08:08:05.461Z",
+    "fetchedAt": "2026-12-09T08:13:08.419Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "🌴 SLEEPING SEE YALL IN THE AM | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "I'm Only Sleeping",
-      "viewer_count": 30,
-      "follower_count": 11457,
+      "viewer_count": 33,
+      "follower_count": 11458,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_billygoat-960x540.jpg",
@@ -291,7 +291,7 @@
       "title": "",
       "game_name": "",
       "viewer_count": null,
-      "follower_count": 743,
+      "follower_count": null,
       "language": "",
       "started_at": "",
       "thumbnail_url": "",
