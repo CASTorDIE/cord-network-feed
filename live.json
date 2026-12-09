@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T04:03:03.741Z",
+  "generatedAt": "2026-12-09T04:08:06.689Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T04:03:03.741Z",
+    "fetchedAt": "2026-12-09T04:08:06.689Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
   "summary": {
     "streamerCount": 44,
-    "liveCount": 5,
-    "offlineCount": 39
+    "liveCount": 4,
+    "offlineCount": 40
   },
   "streamers": [
     {
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "✅24/7 DROP STREAM✅DAY 1035✅!discord✅🙃REVIEWING MY TWITCH RECAP🙃WE'RE BACK WITH MAX ENERGY🙃WE ARE SENDING IT AND ACCEPTING ALL HATE COMMEN",
       "game_name": "Rocket League",
-      "viewer_count": 487,
-      "follower_count": 134091,
+      "viewer_count": 454,
+      "follower_count": 134093,
       "language": "en",
       "started_at": "2026-12-09T01:09:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brycexd-960x540.jpg",
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "🌴 RETURN TO OW RAHHH | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Overwatch",
-      "viewer_count": 77,
+      "viewer_count": 65,
       "follower_count": 11458,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
@@ -50,7 +50,7 @@
       "is_live": true,
       "title": "1ST time Elden Ring Randomizer! Day 5. UNC bangs his head against a wall",
       "game_name": "ELDEN RING",
-      "viewer_count": 19,
+      "viewer_count": 24,
       "follower_count": 352,
       "language": "en",
       "started_at": "2026-12-09T01:56:51Z",
@@ -65,7 +65,7 @@
       "is_live": true,
       "title": "WE BACK!!!!!!!!!!!!!! I MISSED YALL!!!!!!!!! WE GAMING TONIGHT!",
       "game_name": "VALORANT",
-      "viewer_count": 11,
+      "viewer_count": 10,
       "follower_count": 2112,
       "language": "en",
       "started_at": "2026-12-09T01:24:58Z",
@@ -73,21 +73,6 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed7749d-5644-4655-8b8b-9b66e66a33c0-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/floodwater_",
       "description": "I'm FloodWater! Your average gamer with an above average sense of humor 😁.  Drop in and ride the wave 😎                       *Positive Vibes Only*"
-    },
-    {
-      "user_login": "nimbuskfrost",
-      "user_name": "nimbuskfrost",
-      "is_live": true,
-      "title": "I'm Testing things out, Came hang?",
-      "game_name": "Apex Legends",
-      "viewer_count": 1,
-      "follower_count": 123,
-      "language": "en",
-      "started_at": "2026-12-09T02:56:51Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nimbuskfrost-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1132c17-c3f8-4b58-beee-f0c43232628e-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/nimbuskfrost",
-      "description": "twitch: Infinitehavoconline"
     },
     {
       "user_login": "alfieduu",
@@ -495,6 +480,21 @@
       "description": ""
     },
     {
+      "user_login": "nimbuskfrost",
+      "user_name": "nimbuskfrost",
+      "is_live": false,
+      "title": "",
+      "game_name": "",
+      "viewer_count": null,
+      "follower_count": 123,
+      "language": "",
+      "started_at": "",
+      "thumbnail_url": "",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1132c17-c3f8-4b58-beee-f0c43232628e-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/nimbuskfrost",
+      "description": "twitch: Infinitehavoconline"
+    },
+    {
       "user_login": "padbae",
       "user_name": "padbae",
       "is_live": false,
@@ -621,7 +621,7 @@
       "title": "",
       "game_name": "",
       "viewer_count": null,
-      "follower_count": 9186,
+      "follower_count": 9187,
       "language": "",
       "started_at": "",
       "thumbnail_url": "",
