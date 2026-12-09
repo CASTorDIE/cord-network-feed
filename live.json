@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T04:53:06.690Z",
+  "generatedAt": "2026-12-09T04:58:05.174Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T04:53:06.690Z",
+    "fetchedAt": "2026-12-09T04:58:05.174Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,7 +20,7 @@
       "is_live": true,
       "title": "✅24/7 DROP STREAM✅DAY 1035✅!discord✅🙃REVIEWING MY TWITCH RECAP🙃WE'RE BACK WITH MAX ENERGY🙃WE ARE SENDING IT AND ACCEPTING ALL HATE COMMEN",
       "game_name": "Rocket League",
-      "viewer_count": 406,
+      "viewer_count": 381,
       "follower_count": 134116,
       "language": "en",
       "started_at": "2026-12-09T01:09:38Z",
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "🌴 SLEEPING SEE YALL IN THE AM | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "I'm Only Sleeping",
-      "viewer_count": 63,
+      "viewer_count": 67,
       "follower_count": 11458,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
