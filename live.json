@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T04:28:04.330Z",
+  "generatedAt": "2026-12-09T04:33:04.237Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T04:28:04.330Z",
+    "fetchedAt": "2026-12-09T04:33:04.237Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
   "summary": {
     "streamerCount": 44,
-    "liveCount": 4,
-    "offlineCount": 40
+    "liveCount": 3,
+    "offlineCount": 41
   },
   "streamers": [
     {
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "✅24/7 DROP STREAM✅DAY 1035✅!discord✅🙃REVIEWING MY TWITCH RECAP🙃WE'RE BACK WITH MAX ENERGY🙃WE ARE SENDING IT AND ACCEPTING ALL HATE COMMEN",
       "game_name": "Rocket League",
-      "viewer_count": 437,
-      "follower_count": 134103,
+      "viewer_count": 428,
+      "follower_count": 134106,
       "language": "en",
       "started_at": "2026-12-09T01:09:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brycexd-960x540.jpg",
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "🌴 RETURN TO OW RAHHH | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Overwatch",
-      "viewer_count": 87,
+      "viewer_count": 83,
       "follower_count": 11458,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
@@ -50,7 +50,7 @@
       "is_live": true,
       "title": "1ST time Elden Ring Randomizer! Day 5. UNC bangs his head against a wall",
       "game_name": "ELDEN RING",
-      "viewer_count": 22,
+      "viewer_count": 23,
       "follower_count": 352,
       "language": "en",
       "started_at": "2026-12-09T01:56:51Z",
@@ -58,21 +58,6 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/80754222-ce96-417a-b7db-53591adecc51-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/4kaizen_gaming",
       "description": "Old and disabled! Broken but not useless. If you enjoy watching people struggle with difficult games, you are in the right place!"
-    },
-    {
-      "user_login": "floodwater_",
-      "user_name": "FloodWater_",
-      "is_live": true,
-      "title": "WE BACK!!!!!!!!!!!!!! I MISSED YALL!!!!!!!!! WE GAMING TONIGHT!",
-      "game_name": "VALORANT",
-      "viewer_count": 4,
-      "follower_count": 2113,
-      "language": "en",
-      "started_at": "2026-12-09T01:24:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_floodwater_-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed7749d-5644-4655-8b8b-9b66e66a33c0-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/floodwater_",
-      "description": "I'm FloodWater! Your average gamer with an above average sense of humor 😁.  Drop in and ride the wave 😎                       *Positive Vibes Only*"
     },
     {
       "user_login": "alfieduu",
@@ -298,6 +283,21 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2d6ead4-2f68-47bc-bc94-853cf411084d-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/faytefireix",
       "description": "By day, I work in IT and parent. By night, I chase RPG storylines & speedruns for your entertainment! Proud father, balancing dad life with variety streaming. Get ready for some laughs, some fails, and a whole lot of fun! || For business inquiries: Info@FireixMedia.com"
+    },
+    {
+      "user_login": "floodwater_",
+      "user_name": "FloodWater_",
+      "is_live": false,
+      "title": "",
+      "game_name": "",
+      "viewer_count": null,
+      "follower_count": 2113,
+      "language": "",
+      "started_at": "",
+      "thumbnail_url": "",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed7749d-5644-4655-8b8b-9b66e66a33c0-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/floodwater_",
+      "description": "I'm FloodWater! Your average gamer with an above average sense of humor 😁.  Drop in and ride the wave 😎                       *Positive Vibes Only*"
     },
     {
       "user_login": "gatito_maldito",
