@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T06:18:04.684Z",
+  "generatedAt": "2026-12-09T06:23:08.448Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T06:18:04.684Z",
+    "fetchedAt": "2026-12-09T06:23:08.448Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "🌴 SLEEPING SEE YALL IN THE AM | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "I'm Only Sleeping",
-      "viewer_count": 44,
-      "follower_count": 11458,
+      "viewer_count": 40,
+      "follower_count": 11457,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_billygoat-960x540.jpg",
@@ -50,7 +50,7 @@
       "is_live": true,
       "title": "Yap Sesh II !Discord !Wishlist",
       "game_name": "Just Chatting",
-      "viewer_count": 4,
+      "viewer_count": 3,
       "follower_count": 360,
       "language": "en",
       "started_at": "2026-12-09T05:59:12Z",
