@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T02:53:03.356Z",
+  "generatedAt": "2026-12-09T02:58:03.901Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T02:53:03.356Z",
+    "fetchedAt": "2026-12-09T02:58:03.901Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,8 +20,8 @@
       "is_live": true,
       "title": "✅24/7 DROP STREAM✅DAY 1035✅!discord✅🙃REVIEWING MY TWITCH RECAP🙃WE'RE BACK WITH MAX ENERGY🙃WE ARE SENDING IT AND ACCEPTING ALL HATE COMMEN",
       "game_name": "Rocket League",
-      "viewer_count": 769,
-      "follower_count": 134059,
+      "viewer_count": 777,
+      "follower_count": 134066,
       "language": "en",
       "started_at": "2026-12-09T01:09:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brycexd-960x540.jpg",
@@ -35,7 +35,7 @@
       "is_live": true,
       "title": "YAPPING AND HORROR GAMES 💎 GET YOUR SNACKS AND GET IN HERE 💎 !DISCORD !YOUTUBE !MERCH",
       "game_name": "Games + Demos",
-      "viewer_count": 85,
+      "viewer_count": 84,
       "follower_count": 2802,
       "language": "en",
       "started_at": "2026-12-08T23:05:50Z",
@@ -50,7 +50,7 @@
       "is_live": true,
       "title": "🌴 RETURN TO OW RAHHH | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Overwatch",
-      "viewer_count": 73,
+      "viewer_count": 77,
       "follower_count": 11457,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
@@ -58,21 +58,6 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cd87992-ba7b-4e74-95f9-67640acac650-profile_image-300x300.png",
       "twitch_url": "https://www.twitch.tv/billygoat",
       "description": "♡Hey! I play a variety of games from souls to shooters! Check out out my About Page for more info♡"
-    },
-    {
-      "user_login": "floodwater_",
-      "user_name": "FloodWater_",
-      "is_live": true,
-      "title": "WE BACK!!!!!!!!!!!!!! I MISSED YALL!!!!!!!!! WE GAMING TONIGHT!",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "viewer_count": 11,
-      "follower_count": 2111,
-      "language": "en",
-      "started_at": "2026-12-09T01:24:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_floodwater_-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed7749d-5644-4655-8b8b-9b66e66a33c0-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/floodwater_",
-      "description": "I'm FloodWater! Your average gamer with an above average sense of humor 😁.  Drop in and ride the wave 😎                       *Positive Vibes Only*"
     },
     {
       "user_login": "4kaizen_gaming",
@@ -90,19 +75,34 @@
       "description": "Old and disabled! Broken but not useless. If you enjoy watching people struggle with difficult games, you are in the right place!"
     },
     {
-      "user_login": "bribeecool10",
-      "user_name": "bribeecool10",
+      "user_login": "floodwater_",
+      "user_name": "FloodWater_",
       "is_live": true,
-      "title": "Yu-gi-oh MMO????",
-      "game_name": "Yu-Gi-Oh! Master Duel",
-      "viewer_count": 3,
-      "follower_count": 408,
+      "title": "WE BACK!!!!!!!!!!!!!! I MISSED YALL!!!!!!!!! WE GAMING TONIGHT!",
+      "game_name": "VALORANT",
+      "viewer_count": 8,
+      "follower_count": 2111,
       "language": "en",
-      "started_at": "2026-12-09T00:05:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bribeecool10-960x540.jpg",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/77227aad-b78c-4ded-b02f-482ce74adc21-profile_image-300x300.jpeg",
-      "twitch_url": "https://www.twitch.tv/bribeecool10",
-      "description": "I'm a variety Stream who Raises money for my local children's hospital through Extralife every stream"
+      "started_at": "2026-12-09T01:24:58Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_floodwater_-960x540.jpg",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed7749d-5644-4655-8b8b-9b66e66a33c0-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/floodwater_",
+      "description": "I'm FloodWater! Your average gamer with an above average sense of humor 😁.  Drop in and ride the wave 😎                       *Positive Vibes Only*"
+    },
+    {
+      "user_login": "nimbuskfrost",
+      "user_name": "nimbuskfrost",
+      "is_live": true,
+      "title": "I'm Testing things out, Came hang?",
+      "game_name": "Halo: The Master Chief Collection",
+      "viewer_count": 0,
+      "follower_count": 123,
+      "language": "en",
+      "started_at": "2026-12-09T02:56:51Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nimbuskfrost-960x540.jpg",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1132c17-c3f8-4b58-beee-f0c43232628e-profile_image-300x300.png",
+      "twitch_url": "https://www.twitch.tv/nimbuskfrost",
+      "description": "twitch: Infinitehavoconline"
     },
     {
       "user_login": "alfieduu",
@@ -193,6 +193,21 @@
       "profile_image_url": "",
       "twitch_url": "https://www.twitch.tv/boww_wolf",
       "description": ""
+    },
+    {
+      "user_login": "bribeecool10",
+      "user_name": "bribeecool10",
+      "is_live": false,
+      "title": "",
+      "game_name": "",
+      "viewer_count": null,
+      "follower_count": 408,
+      "language": "",
+      "started_at": "",
+      "thumbnail_url": "",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/77227aad-b78c-4ded-b02f-482ce74adc21-profile_image-300x300.jpeg",
+      "twitch_url": "https://www.twitch.tv/bribeecool10",
+      "description": "I'm a variety Stream who Raises money for my local children's hospital through Extralife every stream"
     },
     {
       "user_login": "daniii_phantommm",
@@ -478,21 +493,6 @@
       "profile_image_url": "",
       "twitch_url": "https://www.twitch.tv/mustardfennek",
       "description": ""
-    },
-    {
-      "user_login": "nimbuskfrost",
-      "user_name": "nimbuskfrost",
-      "is_live": false,
-      "title": "",
-      "game_name": "",
-      "viewer_count": null,
-      "follower_count": 123,
-      "language": "",
-      "started_at": "",
-      "thumbnail_url": "",
-      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1132c17-c3f8-4b58-beee-f0c43232628e-profile_image-300x300.png",
-      "twitch_url": "https://www.twitch.tv/nimbuskfrost",
-      "description": "twitch: Infinitehavoconline"
     },
     {
       "user_login": "padbae",
