@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T09:43:09.997Z",
+  "generatedAt": "2026-12-09T09:48:07.440Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T09:43:09.997Z",
+    "fetchedAt": "2026-12-09T09:48:07.440Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -666,7 +666,7 @@
       "title": "",
       "game_name": "",
       "viewer_count": null,
-      "follower_count": null,
+      "follower_count": 564,
       "language": "",
       "started_at": "",
       "thumbnail_url": "",
