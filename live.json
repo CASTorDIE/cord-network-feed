@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T00:28:03.122Z",
+  "generatedAt": "2026-12-09T00:33:06.067Z",
   "schemaVersion": 1,
   "source": {
     "name": "twitch-streams",
     "input": "data/twitch-streams.json",
-    "fetchedAt": "2026-12-09T00:28:03.122Z",
+    "fetchedAt": "2026-12-09T00:33:06.067Z",
     "source": "twitch-helix-streams",
     "requestedCount": 44
   },
@@ -20,7 +20,7 @@
       "is_live": true,
       "title": "🌴  CH. 4 VICE CITY | BE NICE OR I WILL CRASH OUT TODAY | GUAM THON DAY 30 | !thon !goals !move",
       "game_name": "Grand Theft Auto VI",
-      "viewer_count": 85,
+      "viewer_count": 84,
       "follower_count": 11457,
       "language": "en",
       "started_at": "2026-12-08T21:23:48Z",
